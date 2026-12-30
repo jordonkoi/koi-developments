@@ -576,6 +576,14 @@ a:hover {
   object-fit: cover;
 }
 
+.liveframe-carousel {
+  grid-auto-columns: calc((100% - 30px) / 4);
+}
+
+.liveframe-carousel .phone-frame {
+  aspect-ratio: 1 / 1;
+}
+
 .phone-placeholder {
   height: 100%;
   width: 100%;
